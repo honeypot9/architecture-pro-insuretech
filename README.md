@@ -7,3 +7,9 @@
 # Task 2
 
 [README](./Task2/README.md)
+
+# Task 3
+
+[README](./Task3/README.md)
+
+[diagram](./Task3/InsureTech_C4_сontainer-diagram.drawio)
