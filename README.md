@@ -23,3 +23,7 @@
 # Task 5
 
 [README](./Task5/README.md)
+
+# Task 6
+
+[nginx](./Task6/nginx.conf)_
